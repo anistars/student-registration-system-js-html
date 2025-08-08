@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration System</title>
+    <link rel="stylesheet" href="input.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>📚 Student Registration System</h1>
+        <p>Register students and manage their data efficiently</p>
+    </header>
+
+    <div class="container">
+        <div class="left">
+            <h2>Register Student</h2>
+            <form id="student_details_form">
+                <label for="studentName">Student Name:</label>
+                <input type="text" id="studentName" name="studentName" required placeholder="Enter name">
+
+                <label for="studentId">Student ID:</label>
+                <input type="number" id="studentId" name="studentId" required placeholder="Enter ID">
+
+                <label for="emailId">Email ID:</label>
+                <input type="email" id="emailId" name="emailId" required placeholder="Enter email">
+
+                <label for="contactNumber">Contact Number:</label>
+                <input type="number" id="contactNumber" name="contactNumber" required placeholder="10-digit number">
+
+                <button type="submit" class="submitBtn">Submit</button>
+            </form>
+        </div>
+        
+        <div class="right">
+            <h2>Student Records</h2>
+            <div id="result"></div>
+        </div>
+    </div>
+</body>
+</html>
